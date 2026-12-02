@@ -8,7 +8,7 @@
 <body><main>
 <nav><a href="../support/">Support</a><a href="./">Datenschutz</a><a class="lang" href="#english">English</a></nav>
 <h1>Datenschutzerklärung</h1>
-<p class="muted">Conduit für macOS · Stand: 22. November 2026</p>
+<p class="muted">Conduit für macOS · Stand: 2. Dezember 2026</p>
 
 <h2>Kurz gesagt</h2>
 <p>Conduit hat keinen eigenen Server, kein Benutzerkonto, keine Werbung und kein Tracking. Deine Hosts, Zugangsdaten und Sitzungen verlassen deinen Mac nur in Richtung deiner eigenen Rechner und – falls aktiviert – deiner eigenen iCloud.</p>
@@ -23,8 +23,8 @@
 <li><strong>Passwörter und private Schlüssel</strong> liegen ausschließlich im Schlüsselbund von macOS bzw. im iCloud-Schlüsselbund.</li>
 <li><strong>Netzwerkverbindungen</strong> baut Conduit nur zu den Rechnern auf, die du selbst angibst oder bei „Netzwerk durchsuchen“ im lokalen Netz findest. Das gilt auch für Wake-on-LAN, das Ermitteln der MAC-Adresse und die Befehle zum Ausschalten oder Neustarten: Sie gehen nur an deine eigenen Rechner. Für Tailscale verbindet sich Conduit mit dem Koordinationsserver von Tailscale (tailscale.com); dort gilt die Datenschutzerklärung von Tailscale.</li>
 <li><strong>Sitzungsprotokolle</strong> (optional, pro Host einschaltbar) bleiben lokal auf deinem Mac.</li>
-<li><strong>Absturzberichte</strong> sendet macOS nur dann an Apple, wenn du dem in den Systemeinstellungen zugestimmt hast; Apple stellt sie Entwicklern anonymisiert bereit. Zusätzlich speichert Conduit Absturz- und Hänger-Diagnosen, die macOS bereitstellt, lokal auf deinem Mac. Sie werden nur verschickt, wenn du sie beim Feedback selbst mitsendest.</li>
-<li><strong>Feedback</strong> („Hilfe › Feedback senden“) öffnet dein eigenes Mail-Programm. Du siehst und entscheidest, was du schickst. Wir nutzen deine E-Mail nur, um dein Anliegen zu bearbeiten, und löschen sie auf Wunsch.</li>
+<li><strong>Absturzberichte</strong> sendet macOS nur dann an Apple, wenn du dem in den Systemeinstellungen zugestimmt hast; Apple stellt sie Entwicklern anonymisiert bereit. Zusätzlich speichert Conduit Absturz- und Hänger-Diagnosen, die macOS bereitstellt, lokal auf deinem Mac. Eigene Absturz- und Fehlerberichte von Conduit gehen an Sentry, siehe unten.</li>
+<li><strong>Feedback</strong> („Hilfe › Feedback senden“) geht über Sentry an uns, siehe unten. Du siehst vorher, was mitgeschickt wird. Eine E-Mail-Adresse und ein Bildschirmfoto sind freiwillig; wir nutzen sie nur, um dein Anliegen zu bearbeiten, und löschen sie auf Wunsch.</li>
 <li><strong>TestFlight:</strong> Testest du eine Beta über TestFlight, gelten zusätzlich die Bedingungen von Apple. Was du über TestFlight sendest (Feedback, Screenshots, Absturzberichte), stellt Apple uns zur Verfügung.</li>
 </ul>
 
@@ -38,12 +38,23 @@
 <li><strong>Abschalten:</strong> schon beim ersten Start im Willkommensfenster, vor dem ersten gesendeten Ereignis, oder später unter Einstellungen › Allgemein › „Anonyme Nutzungsstatistik senden“. Danach sendet Conduit keine Ereignisse mehr.</li>
 </ul>
 
+<h2>Absturzberichte und Feedback (Sentry)</h2>
+<p>Anbieter ist die Functional Software, Inc. (Sentry), San Francisco (USA); die Daten liegen im Rechenzentrum der EU (Frankfurt am Main). Es gilt der Auftragsverarbeitungsvertrag von Sentry unter <a href="https://sentry.io/legal/dpa/">sentry.io/legal/dpa</a>.</p>
+<ul>
+<li><strong>Absturzberichte:</strong> Stürzt Conduit ab oder tritt ein interner Fehler auf (zum Beispiel, wenn die Datenbank nicht speichern kann), fragt Conduit, ob ein Bericht gesendet werden soll. Gesendet wird erst nach deiner Zustimmung, außer du hast „Automatisch senden“ gewählt.</li>
+<li><strong>Was gesendet wird:</strong> Fehlerart, Aufrufstapel (welche Programmstelle betroffen war), App-Version, macOS-Version, Mac-Modell, Prozessorarchitektur, Sprache und eine zufällige Installationskennung. Dazu dein Kommentar und, falls angegeben, deine E-Mail-Adresse. Beim Feedback deine Nachricht, die angezeigten Diagnose-Angaben und ein Bildschirmfoto, wenn du eines anhängst.</li>
+<li><strong>Was nie gesendet wird:</strong> Hostnamen, IP- oder MAC-Adressen deiner Rechner, Benutzernamen, Passwörter, Schlüssel und Inhalte deiner Sitzungen. Pfade in deinem Benutzerordner werden gekürzt, der Name deines Macs wird entfernt.</li>
+<li><strong>Rechtsgrundlage:</strong> deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) bzw. bei „Automatisch senden“ unser berechtigtes Interesse, Fehler zu beheben (Art. 6 Abs. 1 lit. f DSGVO).</li>
+<li><strong>Abschalten:</strong> Einstellungen › Allgemein › Datenschutz › „Absturz- und Fehlerberichte“ auf „Nie senden“.</li>
+<li><strong>Speicherdauer:</strong> Sentry löscht Berichte und Feedback nach 30 Tagen automatisch.</li>
+</ul>
+
 <h2>Deine Rechte</h2>
 <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren. Die Nutzungsstatistik ist pseudonym; wir können sie dir nicht zuordnen und daher auch keine Auskunft dazu geben. Daten in deinem iCloud-Konto löschst du, indem du Hosts in Conduit löschst oder unter Systemeinstellungen › Apple-Konto › iCloud die Daten von Conduit entfernst. Für Fragen erreichst du uns unter der oben genannten Adresse.</p>
 
 <hr>
 <h1 id="english">Privacy Policy</h1>
-<p class="muted">Conduit for macOS · Last updated: November 22, 2026</p>
+<p class="muted">Conduit for macOS · Last updated: December 2, 2026</p>
 <h2>In short</h2>
 <p>Conduit has no server of its own, no user account, no ads and no tracking. Your hosts, credentials and sessions only ever leave your Mac towards your own computers and – if enabled – your own iCloud.</p>
 <p>To help us improve Conduit, the app sends <strong>anonymous usage statistics</strong> to TelemetryDeck (servers in Germany) – without host names, addresses, user names or credentials. You can turn this off at any time: Settings › General › “Send anonymous usage statistics”.</p>
@@ -55,8 +66,8 @@
 <li><strong>Passwords and private keys</strong> are stored only in the macOS keychain or iCloud Keychain.</li>
 <li><strong>Network connections</strong> are made only to computers you enter yourself or find with “Scan Network” on your local network. This includes Wake-on-LAN, looking up a MAC address and the shut down or restart commands: they only go to your own computers. For Tailscale, Conduit connects to Tailscale's coordination server (tailscale.com); Tailscale's privacy policy applies there.</li>
 <li><strong>Session logs</strong> (optional, per host) stay on your Mac.</li>
-<li><strong>Crash reports</strong> are sent to Apple by macOS only if you have agreed in System Settings; Apple shares them with developers anonymously. Conduit also keeps the crash and hang diagnostics that macOS provides locally on your Mac. They are only sent if you attach them to feedback yourself.</li>
-<li><strong>Feedback</strong> (“Help › Send Feedback”) opens your own mail app. You see and decide what you send. We use your email only to handle your request and delete it on request.</li>
+<li><strong>Crash reports</strong> are sent to Apple by macOS only if you have agreed in System Settings; Apple shares them with developers anonymously. Conduit also keeps the crash and hang diagnostics that macOS provides locally on your Mac. Conduit's own crash and error reports go to Sentry, see below.</li>
+<li><strong>Feedback</strong> (“Help › Send Feedback”) reaches us through Sentry, see below. You see beforehand what is included. An email address and a screenshot are optional; we use them only to handle your request and delete them on request.</li>
 <li><strong>TestFlight:</strong> if you test a beta through TestFlight, Apple's terms apply as well. Whatever you send through TestFlight (feedback, screenshots, crash reports) is made available to us by Apple.</li>
 </ul>
 <h2>Anonymous usage statistics (TelemetryDeck)</h2>
@@ -67,6 +78,16 @@
 <li><strong>Pseudonym:</strong> Conduit creates a random identifier that is stored only on your Mac. Only a hash of it is sent. This lets us count events without us or TelemetryDeck knowing who you are. According to TelemetryDeck, no IP addresses are stored with the events.</li>
 <li><strong>Legal basis:</strong> our legitimate interest in making Conduit stable and useful (Art. 6(1)(f) GDPR).</li>
 <li><strong>Turning it off:</strong> already in the welcome window on first launch, before any event is sent, or later in Settings › General › “Send anonymous usage statistics”. Conduit then stops sending events.</li>
+</ul>
+<h2>Crash reports and feedback (Sentry)</h2>
+<p>The provider is Functional Software, Inc. (Sentry), San Francisco, USA; data is stored in Sentry's EU data center (Frankfurt am Main). Sentry's data processing agreement at <a href="https://sentry.io/legal/dpa/">sentry.io/legal/dpa</a> applies.</p>
+<ul>
+<li><strong>Crash reports:</strong> if Conduit crashes or hits an internal error (for example when the database cannot save), Conduit asks whether to send a report. Nothing is sent without your consent unless you chose “Send Automatically”.</li>
+<li><strong>What is sent:</strong> the error type, call stack (which part of the program was affected), app version, macOS version, Mac model, processor architecture, language and a random installation identifier. Plus your comment and, if given, your email address. For feedback: your message, the diagnostics shown in the dialog and a screenshot if you attach one.</li>
+<li><strong>What is never sent:</strong> host names, IP or MAC addresses of your computers, user names, passwords, keys or the content of your sessions. Paths in your home folder are shortened and your Mac's name is removed.</li>
+<li><strong>Legal basis:</strong> your consent (Art. 6(1)(a) GDPR), or with “Send Automatically” our legitimate interest in fixing bugs (Art. 6(1)(f) GDPR).</li>
+<li><strong>Turning it off:</strong> Settings › General › Privacy › “Crash and Error Reports” › “Never Send”.</li>
+<li><strong>Retention:</strong> Sentry deletes reports and feedback automatically after 30 days.</li>
 </ul>
 <h2>Your rights</h2>
 <p>You have the right of access, rectification, erasure, restriction of processing, data portability and objection, and the right to lodge a complaint with a data protection supervisory authority. The usage statistics are pseudonymous; we cannot link them to you and therefore cannot provide information about them. You delete data in your iCloud account by deleting hosts in Conduit or by removing Conduit's data in System Settings › Apple Account › iCloud. Contact us at the address above with any questions.</p>
